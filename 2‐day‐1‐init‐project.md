@@ -12,11 +12,11 @@ Cấu trúc thư mục sẽ như bên dưới:
 └── docs/        # contains documents
 ```
 
-Việc đơn giản nhất là tạo project. Ở đây mình sẽ chọn ASP.NET CORE Web API:
+Việc đơn giản nhất là tạo project. Ở đây mình sẽ chọn ASP.NET Core Web API:
 
 ![image](https://github.com/user-attachments/assets/256270c5-b93f-469a-b343-519ceb3dbee0)
 
-Điền thông tin cho project và chọn CREATE để tạo project:
+Điền thông tin cho project và bấm CREATE để tạo project:
 
 ![image](https://github.com/user-attachments/assets/a512ed4a-3267-4e29-b6fa-d8c27f63793f)
 
